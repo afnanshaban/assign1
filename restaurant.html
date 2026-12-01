@@ -344,6 +344,9 @@
         
 <!-- 5. Reservation Modal -->
 
+
+<!-- 5. Reservation Modal -->
+
 <div class="modal fade" id="reservationModal"
     tabindex="-1"
     role="dialog"
@@ -357,23 +360,20 @@
             <div class="modal-header">
 
                 <h2 class="modal-title fs-5" id="reservationModalLabel">
-                    احجز طاولتك
+                    حجز طاولة
                 </h2>
 
                 <button type="button" class="btn-close ms-0"
                     data-bs-dismiss="modal"
-                    aria-label="اغلاق"></button>
+                    aria-label="إغلاق"></button>
 
             </div>
 
             <div class="modal-body">
 
-                <p class="mb-4">
-                    احجز طاولتك الان لتجربة طعام لا تُنسى
-                </p>
-
                 <form>
 
+                    <!-- Full Name -->
                     <div class="mb-3">
                         <label for="customerName" class="form-label">
                             الاسم الكامل
@@ -381,55 +381,87 @@
 
                         <input type="text" class="form-control"
                             id="customerName"
-                            placeholder="ادخل اسمك" required>
+                            placeholder="أدخل الاسم الكامل"
+                            required>
                     </div>
 
+                    <!-- Email -->
                     <div class="mb-3">
                         <label for="customerEmail" class="form-label">
-                            البريد الالكتروني
+                            البريد الإلكتروني
                         </label>
 
                         <input type="email" class="form-control"
                             id="customerEmail"
-                            placeholder="example@email.com" required>
+                            placeholder="example@email.com"
+                            required>
                     </div>
 
+                    <!-- Phone -->
                     <div class="mb-3">
-                        <label for="reservationData" class="form-label">
-                            تاريخ الحجز
+                        <label for="customerPhone" class="form-label">
+                            رقم الهاتف
+                        </label>
+
+                        <input type="tel" class="form-control"
+                            id="customerPhone"
+                            placeholder="أدخل رقم الهاتف"
+                            required>
+                    </div>
+
+                    <!-- Date -->
+                    <div class="mb-3">
+                        <label for="reservationDate" class="form-label">
+                            التاريخ
                         </label>
 
                         <input type="date" class="form-control"
-                            id="reservationData" required>
+                            id="reservationDate"
+                            required>
                     </div>
 
+                    <!-- Time -->
                     <div class="mb-3">
                         <label for="reservationTime" class="form-label">
-                            وقت الحجز
+                            الوقت
                         </label>
 
                         <input type="time" class="form-control"
-                            id="reservationTime" required>
+                            id="reservationTime"
+                            required>
                     </div>
 
+                    <!-- Number of Guests -->
                     <div class="mb-3">
                         <label for="guests" class="form-label">
-                            عدد الاشخاص
+                            عدد الضيوف
                         </label>
 
                         <select class="form-select" id="guests" required>
 
-                            <option value="">اختر عدد الاشخاص</option>
-                            <option value="1">شخص واحد</option>
-                            <option value="2">شخصان</option>
-                            <option value="3">3 اشخاص</option>
-                            <option value="4">4 اشخاص</option>
-                            <option value="5">5 اشخاص</option>
-                            <option value="6">6 اشخاص</option>
+                            <option value="">اختر عدد الضيوف</option>
+                            <option value="1">ضيف واحد</option>
+                            <option value="2">ضيفان</option>
+                            <option value="3-4">3-4 ضيوف</option>
+                            <option value="5-6">5-6 ضيوف</option>
+                            <option value="7+">7 ضيوف فأكثر</option>
 
                         </select>
                     </div>
 
+                    <!-- Special Requests -->
+                    <div class="mb-3">
+                        <label for="specialRequests" class="form-label">
+                            طلبات خاصة
+                        </label>
+
+                        <textarea class="form-control"
+                            id="specialRequests"
+                            rows="3"
+                            placeholder="اكتب طلباتك الخاصة (اختياري)"></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
                     <button type="submit" class="btn btn-warning w-100">
                         تأكيد الحجز
                     </button>
@@ -443,6 +475,7 @@
     </div>
 
 </div>
+
 
         <!-- 6 Footer -->
 
