@@ -1,0 +1,303 @@
+/* General Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 24px 14px;
+    background: #e9e9ed;
+    color: #eeeef4;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+/* Main App */
+.app {
+    width: 100%;
+    max-width: 900px;
+    min-height: calc(100vh - 48px);
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    background: #101019;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+/* Header */
+.top-bar {
+    padding: 22px 30px;
+    background: #19192d;
+    border-bottom: 4px solid #ffc400;
+    text-align: right;
+}
+
+.top-bar h1 {
+    color: #ffc400;
+    font-size: 23px;
+    margin-bottom: 6px;
+}
+
+.top-bar p {
+    color: #88889a;
+    font-size: 13px;
+}
+
+/* Container */
+.container {
+    width: min(100% - 40px, 620px);
+    margin: 42px auto;
+    flex: 1;
+}
+
+
+/* Intro Section */
+.intro {
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.intro h2 {
+    color: #ffc400;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.intro p {
+    color: #777789;
+    font-size: 14px;
+}
+
+/* Task Form */
+.task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 17px 18px;
+    color: #fff;
+    background: #1b1b30;
+    border: 2px solid #343447;
+    border-radius: 12px;
+    outline: none;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.task-form input:focus {
+    border-color: #ffc400;
+}
+
+.task-form input::placeholder {
+    color: #777789;
+}
+
+.add-btn {
+    padding: 0 25px;
+    border: none;
+    border-radius: 12px;
+    color: #171717;
+    background: #ffc400;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-btn:hover {
+    background: #e6b000;
+}
+
+/* Toolbar */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-btn,
+.clear-btn {
+    padding: 10px 17px;
+    color: #aaaabb;
+    background: #1b1b30;
+    border: 1px solid #303044;
+    border-radius: 9px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-btn:hover {
+    border-color: #ffc400;
+    color: #ffc400;
+}
+
+.filter-btn.active {
+    color: #ffc400;
+    border-color: #ffc400;
+    background: #29251a;
+}
+
+/* Clear Completed Button */
+.clear-btn {
+    color: #e45c68;
+    background: #28151d;
+    border-color: #49202b;
+}
+
+.clear-btn:hover {
+    background: #3a1b25;
+}
+
+/* Task List */
+.task-list {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: #1b1b30;
+    border: 1px solid #303044;
+    border-radius: 10px;
+}
+
+.task-item input {
+    width: 18px;
+    height: 18px;
+    accent-color: #ffc400;
+    cursor: pointer;
+}
+
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+    color: #eeeef4;
+}
+
+.task-item.completed .task-text {
+    color: #777789;
+    text-decoration: line-through;
+}
+
+/* Delete Button */
+.delete-btn {
+    padding: 7px 11px;
+    color: #ff727d;
+    background: #321923;
+    border: 1px solid #512631;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #512631;
+}
+
+/* Empty Message */
+.empty-message {
+    padding: 52px 10px;
+    color: #666678;
+    text-align: center;
+    font-size: 14px;
+}
+
+.empty-icon {
+    display: block;
+    margin-bottom: 24px;
+    color: #454555;
+    font-size: 38px;
+}
+
+/* Remaining Tasks */
+.remaining {
+    margin: 20px 0 35px;
+    color: #777789;
+    text-align: center;
+    font-size: 14px;
+}
+
+.remaining strong {
+    color: #ffc400;
+}
+
+/* Footer */
+footer {
+    padding: 23px 12px;
+    color: #666678;
+    background: #0b0b13;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    body {
+        padding: 0;
+    }
+
+    .app {
+        min-height: 100vh;
+    }
+
+    .top-bar {
+        padding: 18px;
+    }
+
+    .top-bar h1 {
+        font-size: 18px;
+    }
+
+    .container {
+        width: calc(100% - 28px);
+        margin: 32px auto;
+    }
+
+    .intro h2 {
+        font-size: 30px;
+    }
+
+    .task-form {
+        flex-direction: column;
+    }
+
+    .task-form input,
+    .add-btn {
+        min-height: 52px;
+    }
+
+    .toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .filters {
+        justify-content: space-between;
+    }
+
+    .filter-btn {
+        flex: 1;
+        padding: 10px 8px;
+    }
+
+    .clear-btn {
+        width: 100%;
+    }
+}
