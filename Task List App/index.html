@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>قائمة مهامي</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="app">
+
+            <header class="top-bar">
+                <div>
+                    <h1>المهمة 01 - تطبيق قائمة المهام</h1>
+                    <p>(events) الاحداث (DOM) الاسبوع 09 - التعامل مع شجرة المستند</p>
+                </div>
+            </header>
+
+            <main class="container">
+
+                <section class="intro">
+                    <h2>قائمة مهامي</h2>
+                    <p>كن منظماً و منتجاً</p>
+                </section>
+
+                <form id="taskform" class="task-form">
+
+                    <input type="text"
+                    id="taskInput"
+                    placeholder="ما المهمة التي تريد انجازها؟"
+                    autocomplete="off"
+                    required>
+
+                    <button type="submit" class="add-btn">
+                        اضافة
+                    </button>
+
+                </form>
+
+                <section class="toolbar">
+
+                    <div class="filters">
+                        <button class="filter-btn active" data-filter="all">
+                            الكل
+                        </button>
+
+                        <button class="filter-btn" data-filter="active">
+                            النشطة
+                        </button>
+
+                        <button class="filter-btn" data-filter="completed">
+                            المكتملة
+                        </button>
+                    </div>
+
+                    <button id="clearCompleted" class="clear-btn">
+                        حذف المكتملة
+                    </button>
+
+                </section>
+
+                <ul id="taskList" class="task-list"></ul>
+
+                <p id="emptyMessage" class="empty-message">
+                    <span class="empty-icon"></span>
+                    لا توجد مهام بعد، اضف مهمة من الاعلى!
+                </p>
+
+                <p class="remaining">
+                    المهام المتبقية:
+                    <strong id="remainingCount">0</strong>
+                </p>
+
+            </main>
+
+            <footer>
+                جامعة الاقصى - كلية الادارة - تصميم وادارة مواقع الانترنت 1
+            </footer>
+
+        </div>
+
+        <script src="script.js"></script>
+        
+    </body>
+</html>
