@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تطبيق الطقس</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+         <header class="top-bar">
+
+            <div>
+                <h1>المهمة 01 - تطبيق الطقس</h1>
+                <p>الاسبوع 10 - واجهة Fetch API والتخزين المحلي (localStorage)</p>
+            </div>
+         </header>
+
+         <!-- Main Content -->
+          <main class="container">
+
+            <!-- Search Form -->
+             <form id="searchform" class="search-form">
+
+                <input
+                type="text"
+                id="cityInput"
+                placeholder="اكتب اسم المدينة (مثلاً: London او Gaza او Tokyo)..."
+                required
+                >
+
+                <button type="submit">
+                    بحث
+                </button>
+
+             </form>
+
+             <!-- Weather Result -->
+              <section id="weatherResult" class="weather-result">
+
+                <h2>نتيجة الطقس</h2>
+
+              </section>
+
+              <!-- Error Message -->
+               <p id="errorMessage" class="error-message"></p>
+
+               <!-- Recent Searches -->
+                <section class="recent-section">
+
+                    <h2>عمليات البحث الاخيرة</h2>
+
+                    <div id="recentSearches" class="recent-searches">
+
+                    </div>
+
+                </section>
+
+          </main>
+
+          <!-- Footer -->
+           <footer>
+            جامعة الاقصى - تصميم وادارة مواقع الانترنت 1
+           </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

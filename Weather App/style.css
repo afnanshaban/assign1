@@ -1,0 +1,250 @@
+/* General Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 24px 14px;
+    background: #e9e9ed;
+    color: #eeeef4;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+/* Main App */
+.app {
+    width: 100%;
+    max-width: 900px;
+    min-height: calc(100vh - 48px);
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    background: #101019;
+    overflow: hidden;
+}
+
+/* Header */
+.top-bar {
+    padding: 22px 30px;
+    background: #19192d;
+    border-bottom: 4px solid #ffc400;
+    text-align: right;
+}
+
+.top-bar h1 {
+    color: #ffc400;
+    font-size: 23px;
+    margin-bottom: 6px;
+}
+
+.top-bar p {
+    color: #88889a;
+    font-size: 13px;
+}
+
+/* Main Container */
+.container {
+    width: calc(100% - 40px);
+    max-width: 660px;
+    margin: 42px auto;
+    flex: 1;
+}
+
+/* Search Form */
+.search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 17px 18px;
+    color: #fff;
+    background: #1b1b30;
+    border: 2px solid #343447;
+    border-radius: 12px;
+    outline: none;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.search-form input:focus {
+    border-color: #ffc400;
+}
+
+.search-form input::placeholder {
+    color: #777789;
+}
+
+.search-form button {
+    padding: 0 25px;
+    border: none;
+    border-radius: 12px;
+    color: #171717;
+    background: #ffc400;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-form button:hover {
+    background: #e6b000;
+}
+
+/* Weather Result */
+.weather-result {
+    margin-top: 30px;
+}
+
+.weather-card {
+    padding: 30px 20px;
+    background: #1b1b30;
+    border: 1px solid #343447;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.weather-card h2 {
+    color: #ffc400;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+.temperature {
+    color: #fff;
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.weather-description {
+    color: #aaaabb;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.weather-details div {
+    padding: 12px 18px;
+    background: #25253b;
+    border-radius: 9px;
+    color: #eeeef4;
+}
+
+/* Error Message */
+.error-message {
+    margin: 15px 0;
+    color: #ff727d;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Recent Searches */
+.recent-section {
+    margin-top: 25px;
+}
+
+.recent-section h2 {
+    margin-bottom: 15px;
+    color: #88889a;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.recent-searches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.recent-searches button {
+    padding: 10px 18px;
+    color: #ffc400;
+    background: #1b1b30;
+    border: 1px solid #343447;
+    border-radius: 8px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.recent-searches button:hover {
+    border-color: #ffc400;
+    background: #29251a;
+}
+
+/* Footer */
+footer {
+    padding: 23px 12px;
+    color: #666678;
+    background: #0b0b13;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 520px) {
+    
+    body {
+        padding: 0;
+    }
+
+    .app {
+        min-height: 100vh;
+    }
+    .top-bar {
+        padding: 18px;
+    }
+
+    .top-bar h1 {
+        font-size: 18px;
+    }
+
+    .container {
+        width: calc(100% - 28px);
+        margin: 30px auto;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+
+    .search-form input,
+    .search-form button {
+        min-height: 52px;
+    }
+
+    .weather-card {
+        padding: 22px 12px;
+    }
+
+    .temperature {
+        font-size: 40px;
+    }
+
+    .weather-details {
+        flex-direction: column;
+    }
+
+    .weather-details div {
+        width: 100%;
+    }
+}
